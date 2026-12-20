@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+
+@font-face {
+    font-family: 'Clash Display';
+    src: url('/fonts/ClashDisplay-Light.woff2') format('woff2');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Clash Display';
+    src: url('/fonts/ClashDisplay-Regular.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Clash Display';
+    src: url('/fonts/ClashDisplay-Medium.woff2') format('woff2');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'ca';
+    src: url('/fonts/ca.woff2') format('woff2');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'ba';
+    src: url('/fonts/ba.woff2') format('woff2');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+
+@theme {
+
+  --font-heading2: "Clash Display", ui-sans-serif, system-ui, sans-serif;
+  --font-text: "ba", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "General Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-heading: "ca", ui-sans-serif, system-ui, sans-serif;
+
+  --color-cream: #FEFEFE;
+  --color-cream-alt: #E9E9E9;
+  --color-cream-alt2: #F3F2F2;
+  --color-cream-hover: #111111;
+  --color-cream-border: #111111;
+  --color-ink: #111111;
+  --color-muted: #6B6B68;
+}
+
+body {
+  margin: 0;
+  background-color: var(--color-cream);
+  color: var(--color-ink);
+  font-family: var(--font-text);
+}
+
+html, body {
+  overflow-x: hidden;
+}
